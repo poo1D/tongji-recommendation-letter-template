@@ -1,0 +1,107 @@
+% !TeX program = xelatex
+% Anonymized Tongji University recommendation-letter template.
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[
+  top=8.5mm,
+  bottom=23mm,
+  left=24mm,
+  right=24mm,
+  footskip=13mm
+]{geometry}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{eso-pic}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{setspace}
+
+\definecolor{tongjiblue}{HTML}{005BAC}
+\definecolor{softgray}{HTML}{555555}
+\definecolor{placeholdergray}{HTML}{777777}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.68em}
+\setstretch{1.06}
+\emergencystretch=0.8em
+
+\newcommand{\Field}[1]{\textcolor{placeholdergray}{\textit{[#1]}}}
+
+% Official Tongji seal, kept pale so later text remains readable.
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node at ([yshift=-20mm]current page.center) {%
+      \includegraphics[width=0.28\paperwidth]{assets/logo-watermark.pdf}%
+    };
+  \end{tikzpicture}%
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{%
+  \begin{minipage}{\textwidth}
+    \color{tongjiblue}\rule{\textwidth}{0.75pt}\\[1.0mm]
+    \centering\color{softgray}\fontsize{7.1}{8.4}\selectfont
+    \textcolor{tongjiblue}{\bfseries Jiading Campus:}
+    No. 4800 Cao'an Highway, Jiading District, Shanghai 201804, China\\[-0.1mm]
+    \textcolor{tongjiblue}{\bfseries Siping Road Campus:}
+    No. 1239 Siping Road, Yangpu District, Shanghai 200092, China
+    \quad \textcolor{tongjiblue}{\bfseries www.tongji.edu.cn}
+  \end{minipage}%
+}
+
+\begin{document}
+\thispagestyle{fancy}
+
+\noindent
+\begin{minipage}[c]{0.48\textwidth}
+  \includegraphics[width=0.94\linewidth]{assets/Tongji.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.48\textwidth}
+  \raggedleft
+  {\bfseries\color{tongjiblue}\Field{Recommender Name}}\\[-0.2mm]
+  {\small \Field{Title and Department}}\\[-0.2mm]
+  {\small Tongji University}\\[-0.2mm]
+  {\small\textcolor{tongjiblue}{Email:} \Field{Email Address}}\\[-0.2mm]
+  {\small\textcolor{tongjiblue}{Tel:} \Field{Telephone}}
+\end{minipage}
+
+\vspace{3.4mm}
+\noindent\color{tongjiblue}\rule{\textwidth}{0.85pt}
+\color{black}
+
+\vspace{3.6mm}
+\noindent\hfill\Field{Date}\par
+
+\vspace{3.0mm}
+\noindent{\large\bfseries Re: Letter of Recommendation for \Field{Applicant Name}}
+
+\vspace{3.7mm}
+\noindent{\large\bfseries Dear Members of the Admissions Committee,}
+
+\vspace{2.6mm}
+
+I am pleased to recommend \Field{Applicant Name} for admission to \Field{Program Name} at \Field{University Name}. I have known the applicant since \Field{Year or Term} as \Field{course instructor, research supervisor, or other relationship}. During this period, I had the opportunity to evaluate the applicant's academic preparation, approach to technical work, and readiness for advanced study.
+
+In \Field{course, project, or research setting}, the applicant demonstrated a strong command of \Field{relevant subject area}. One example was \Field{specific assignment, project, or research task}, in which the applicant was responsible for \Field{concrete responsibility}. The work required \Field{methods, tools, or analytical skills} and resulted in \Field{grade, ranking, measurable outcome, or verified contribution}. This example showed an ability to connect theoretical understanding with careful implementation and evidence-based analysis.
+
+The applicant also showed the capacity to learn unfamiliar material, respond constructively to feedback, and communicate technical reasoning clearly. Rather than treating individual methods as isolated requirements, the applicant was able to organize them into a coherent problem-solving process. \Field{Add one brief observation about initiative, collaboration, independence, or academic interest that the recommender personally witnessed.}
+
+Based on the applicant's performance in \Field{course or project} and the evidence described above, I believe \Field{Applicant Name} has the analytical foundation, motivation, and academic maturity needed for graduate study. I recommend the applicant \Field{strongly / without reservation} and would appreciate your favorable consideration.
+
+\vspace{2.4mm}
+\noindent Sincerely,
+
+\vspace{13mm}
+\noindent{\large\bfseries \Field{Recommender Name}}\\[-0.1mm]
+\Field{Title}\\[-0.1mm]
+\Field{Department / School}\\[-0.1mm]
+Tongji University\\[-0.1mm]
+\Field{Email and Telephone}
+
+\end{document}
