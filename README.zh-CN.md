@@ -4,7 +4,15 @@
 
 这是一个经过匿名化处理的单页英文推荐信模板，包含同济大学视觉元素。即使你从未使用过 LaTeX，也可以按照下面的步骤完成修改和导出。
 
-你可以先查看编译好的 [PDF 效果预览](tongji-template.pdf)。
+## 效果预览
+
+<p align="center">
+  <a href="tongji-template.pdf">
+    <img src="assets/tongji-template-preview.png" alt="同济大学推荐信模板效果预览" width="680">
+  </a>
+</p>
+
+点击预览图可以打开编译好的 PDF。
 
 ## 最简单的用法：使用 Overleaf
 

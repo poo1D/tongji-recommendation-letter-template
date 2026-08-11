@@ -4,6 +4,16 @@
 
 An anonymized, one-page LaTeX recommendation-letter template using Tongji University visual elements.
 
+## Preview
+
+<p align="center">
+  <a href="tongji-template.pdf">
+    <img src="assets/tongji-template-preview.png" alt="Rendered preview of the Tongji University recommendation letter template" width="680">
+  </a>
+</p>
+
+Click the preview to open the compiled PDF.
+
 ## Features
 
 - A4 letter layout
